@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; URL='/R/'">
+  <title>跳转中...</title>
+  <script>
+    // GitHub Pages SPA 刷新 404 解决方案
+    // 把当前路径存起来，跳转到首页后由前端路由恢复
+    sessionStorage.redirect = location.href;
+  </script>
+</head>
+<body>
+  <p>正在跳转，请稍候...</p>
+</body>
+</html>
